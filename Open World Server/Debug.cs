@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace OpenWorld {
+    public static class Debug {
+
+        public static void DisplayCoords() {
+            Console.SetCursorPosition(0, 0);
+            Console.Write("                                                 ");
+            Console.SetCursorPosition(0, 0);
+            Console.WriteLine($"X: {Globals.posX}, Y: {Globals.posY}");
+        }
+
+    }
+}

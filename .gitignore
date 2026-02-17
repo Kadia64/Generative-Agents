@@ -1,0 +1,44 @@
+# ── Never commit ─────────────────────────────────────────────────
+project_research/
+
+# ── C# build artifacts ────────────────────────────────────────────
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.ncrunchproject
+*.DotSettings.user
+
+# ── Python artifacts ──────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# ── Agent session logs ────────────────────────────────────────────
+agent/logs/
+
+# ── Node / React (future monitor/) ───────────────────────────────
+node_modules/
+monitor/dist/
+monitor/.next/
+.next/
+*.lock
+!package-lock.json
+
+# ── IDE / OS ──────────────────────────────────────────────────────
+.idea/
+.vscode/settings.json
+*.suo
+.DS_Store
+Thumbs.db
+desktop.ini
