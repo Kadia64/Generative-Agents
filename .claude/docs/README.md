@@ -27,4 +27,5 @@ Written during sessions when something important about the system is discovered 
 
 | File | Contents |
 |------|----------|
+| `system-overview.md` | Full 3-component architecture, data flows, cognitive pipeline, planned monitor |
 | `protocol.md` | Full C# ↔ Python TCP message format |
