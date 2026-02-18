@@ -210,3 +210,6 @@ When I learn something important about how the system works, I document it in `.
 - GitHub repo: https://github.com/Kadia64/Generative-Agents
 - C# project "Open World Server" will eventually migrate to MonoGame (2D graphics)
 - ServerLog debug pipeline implemented (C# debug → Python GUI via state message)
+- **React monitor scaffold built** — Vite + React + Tailwind v4, all 6 tabs + decision log sidebar
+  with mock data, dark mode. Ready to connect via WebSocket.
+  See `.claude/docs/monitor-status.md` for next steps (WebSocket server, live data wiring).
