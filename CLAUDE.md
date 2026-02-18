@@ -121,6 +121,7 @@ Generative Agents/
 ├── .claude/                    Claude session configuration
 │   ├── plans/                  Implementation plans I write during planning sessions
 │   ├── docs/                   Reference docs for me to understand the system
+│   ├── rules/                  Standing rules that apply to every session
 │   └── context/                (future use)
 │
 └── CLAUDE.md                   This file
@@ -194,6 +195,7 @@ cd agent && python main.py
 |--------|---------|-----------------|
 | `.claude/plans/` | Implementation plans created during planning sessions | Me (Claude) via EnterPlanMode |
 | `.claude/docs/` | Reference docs: protocol specs, system notes, research summaries | Me or you |
+| `.claude/rules/` | Standing rules that apply to every session (subagent usage, etc.) | You or me |
 | `.claude/context/` | Future use | TBD |
 
 When starting a new feature, I write the plan to `.claude/plans/[feature-name].md`.
